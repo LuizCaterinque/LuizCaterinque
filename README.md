@@ -19,8 +19,6 @@ Atualmente, estou estudando Python e desenvolvendo meus próprios projetos para 
 ## 💻 Tecnologias e ferramentas
 
 - 🐍 Python
-- 🌐 HTML
-- 🎨 CSS
 - 🖥️ Tkinter
 - 🔧 Git e GitHub
 
