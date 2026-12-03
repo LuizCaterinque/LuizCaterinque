@@ -17,7 +17,7 @@ Atualmente, estou estudando Python e desenvolvendo meus próprios projetos para 
 | Projeto                | Descrição                                                |
 | ---------------------- | -------------------------------------------------------- |
 | 🎮 SpaceRam            | Jogo desenvolvido por mim, com versões em Python e HTML. |
-| 🧾 Sistema NFS-e/RPS-e | Sistema para emissão de documentos fiscais de serviços.  |
+| 🧾 Sistema RPS-e       | Sistema para emissão de documentos fiscais de serviços.  |
 | 🛒 Sistema de Mercado  | Sistema de gerenciamento comercial, vendas e estoque.    |
 
 ## 💻 Tecnologias e ferramentas
