@@ -1,24 +1,24 @@
 ## Hi there 👋
 
 
-## *print("Seja Bem-Vindo ao meu perfil.")*
+## Olá 👋
 
-
-## *print("Olá! Eu sou Luiz Felipe Caterinque Campos.")*
-
-
+```python
+## print("Seja bem-vindo ao meu perfil.")
+## print("Olá! Eu sou Luiz Felipe Caterinque Campos.")
+```
 
 Tenho 15 anos e sou apaixonado por tecnologia, programação e desenvolvimento de software.
 
-Atualmente, estou estudando Python e desenvolvendo meus próprios projetos para colocar meus conhecimentos em prática. Gosto de criar soluções, explorar novas tecnologias e aprender cada vez mais sobre o mundo da programação.
+Atualmente, estou estudando Python e desenvolvendo meus próprios projetos para colocar meus conhecimentos na prática. Gosto de criar soluções, explorar novas tecnologias e aprender cada vez mais sobre o mundo da programação.
 
 ## 🚀 Meus projetos
 
-| Projeto                | Descrição                                                |
-| ---------------------- | -------------------------------------------------------- |
-| 🎮 SpaceRam            | Jogo desenvolvido por mim, com versões em Python e HTML. |
-| 🧾 Sistema RPS-e       | Sistema para emissão de documentos fiscais de serviços.  |
-| 🛒 Sistema de Mercado  | Sistema de gerenciamento comercial, vendas e estoque.    |
+| Projeto | Descrição |
+|---------|-----------|
+| 🎮 SpaceRam | Jogo desenvolvido por mim, com versões em Python e HTML. |
+| 🧾 Sistema RPS-e | Sistema para emissão de documentos fiscais de serviços. |
+| 🛒 Sistema de Mercado | Sistema de gerenciamento comercial, vendas e estoque. |
 
 ## 💻 Tecnologias e ferramentas
 
@@ -26,6 +26,15 @@ Atualmente, estou estudando Python e desenvolvendo meus próprios projetos para 
 - 🌐 HTML
 - 🖥️ Tkinter
 - 🔧 Git e GitHub
+
+## 🏆 Certificados
+
+| Curso | Instituição | Carga horária | Conclusão | Certificado |
+|-------|-------------|---------------|-----------|-------------|
+| 🐍 Python 3 – Mundo 1 | Curso em Vídeo | 40h | 06/02/2026 | [Ver certificado](https://github.com/SEU-USUARIO/SEU-USUARIO/blob/main/certificados/python-mundo-1.pdf) |
+| 🐍 Python 3 – Mundo 2 | Curso em Vídeo | 40h | 12/04/2026 | [Ver certificado](https://github.com/SEU-USUARIO/SEU-USUARIO/blob/main/certificados/python-mundo-2.pdf) |
+| 🐍 Python 3 – Mundo 3 | Curso em Vídeo | 40h | 02/10/2026 | [Ver certificado](https://github.com/SEU-USUARIO/SEU-USUARIO/blob/main/certificados/python-mundo-3.pdf) |
+| 🎮 Curso de Python (1º lugar no grupo) | Kodland | 40 aulas | 21/11/2026 | [Ver certificado](https://github.com/SEU-USUARIO/SEU-USUARIO/blob/main/certificados/kodland-python.pdf) |
 
 ## 🎯 Meu objetivo
 
@@ -44,7 +53,7 @@ Estou construindo minha trajetória na programação, um projeto de cada vez.
 
 - GitHub: [Luiz Felipe](https://github.com/SEU-USUARIO)
 
----
-
-- **print("Grandes projetos começam com pequenas linhas de código.")**
-- **print("Sempre aprendendo. Sempre evoluindo.")**
+```python
+## print("Grandes projetos iniciais com pequenas linhas de código.")
+## print("Sempre aprendendo. Sempre evoluindo.")
+```
