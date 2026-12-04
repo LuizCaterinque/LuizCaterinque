@@ -1,8 +1,6 @@
 ## Hi there 👋
 
 
-## Olá 👋
-
 ```python
 ## print("Seja bem-vindo ao meu perfil.")
 ## print("Olá! Eu sou Luiz Felipe Caterinque Campos.")
@@ -33,7 +31,7 @@ Atualmente, estou estudando Python e desenvolvendo meus próprios projetos para 
 |-------|-------------|---------------|-----------|-------------|
 | 🐍 Python 3 – Mundo 1 | Curso em Vídeo | 40h | 06/02/2026 | [Ver certificado](https://github.com/LuizCaterinque/LuizCaterinque/blob/main/python-mundo-1.pdf) |
 | 🐍 Python 3 – Mundo 2 | Curso em Vídeo | 40h | 12/04/2026 | [Ver certificado](https://github.com/LuizCaterinque/LuizCaterinque/blob/main/python-mundo-2.pdf) |
-| 🐍 Python 3 – Mundo 3 | Curso em Vídeo | 40h | 02/10/2026 | [Ver certificado](https://github.com/LuizCaterinque/LuizCaterinque/blob/main/certificados/python-mundo-3.pdf) |
+| 🐍 Python 3 – Mundo 3 | Curso em Vídeo | 40h | 02/10/2026 | [Ver certificado](https://github.com/LuizCaterinque/LuizCaterinque/blob/main/python-mundo-3.pdf) |
 | 🎮 Curso de Python (1º lugar no grupo) | Kodland | 40 aulas | 21/11/2026 | [Ver certificado](https://github.com/LuizCaterinque/LuizCaterinque/blob/main/kodland-python.pdf) |
 
 ## 🎯 Meu objetivo
