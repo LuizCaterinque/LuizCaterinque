@@ -1,10 +1,10 @@
 ## Hi there 👋
 
 
-```python
+
 ## print("Seja bem-vindo ao meu perfil.")
 ## print("Olá! Eu sou Luiz Felipe Caterinque Campos.")
-```
+
 
 Tenho 15 anos e sou apaixonado por tecnologia, programação e desenvolvimento de software.
 
