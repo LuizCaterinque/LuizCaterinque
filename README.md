@@ -2,9 +2,11 @@
 
 
 
-## print("Seja bem-vindo ao meu perfil.")
-## print("Olá! Eu sou Luiz Felipe Caterinque Campos.")
+![Seja bem-vindo](bem-vindo.svg)
 
+```python
+print("Olá! Eu sou Luiz Felipe Caterinque Campos.")
+```
 
 Tenho 15 anos e sou apaixonado por tecnologia, programação e desenvolvimento de software.
 
@@ -51,7 +53,7 @@ Estou construindo minha trajetória na programação, um projeto de cada vez.
 
 - GitHub: [Luiz Felipe](https://github.com/SEU-USUARIO)
 
-```python
+
 ## print("Grandes projetos iniciais com pequenas linhas de código.")
 ## print("Sempre aprendendo. Sempre evoluindo.")
-```
+
