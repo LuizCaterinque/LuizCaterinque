@@ -51,7 +51,7 @@ Estou construindo minha trajetória na programação, um projeto de cada vez.
 
 ## 📫 Onde me encontrar
 
-- GitHub: [LuizCaterinque]((https://github.com/LuizCaterinque))
+- GitHub: [Luiz Caterinque]((https://github.com/LuizCaterinque))
 
 
 ## print("Grandes projetos iniciais com pequenas linhas de código.")
